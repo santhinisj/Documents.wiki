@@ -13,3 +13,26 @@
 
 ### Get started with mongo
 
+1. Install community edition of MongoDB
+https://www.mongodb.com/docs/manual/installation/
+2. Install mongosh[mongo sh - this is the shell you are gonna work with to access and read db queries, once installed open terminal and type mongosh this will open up the shell]
+https://www.mongodb.com/docs/mongodb-shell/install/
+
+***
+
+
+###Using mongosh
+- open terminal and type mongosh this will open up the shell
+### Commands
+- show dbs [ show all dbs]
+- use newdb[ open up newdb or create newdb and open it for you]
+- show collections[ is like tables in MySQL, where you store the data]
+- db.dopdatabase() 
+> to drop a database use this inside the use newdb
+- cls - clear screen
+- exit - to exit out of the shell
+- db.users.insertOne({name:"John"})
+- db.users.find()
+- Every single object that you store inside of a database is called document.
+###video
+[tutorial](https://www.youtube.com/watch?v=ofme2o29ngU)
